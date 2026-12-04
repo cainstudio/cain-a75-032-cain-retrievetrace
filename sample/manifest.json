@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10880,
+      "sha256": "ce767732eb74321a9e9bd4fc3167489280123f5d1af060e66275ea939377ce7f"
+    },
+    "report.md": {
+      "bytes": 2011,
+      "sha256": "63c668b74999c42badb1fab22f5ff1d62405dfde7c1933ba62bb4327e6003170"
+    }
+  },
+  "created_at": "2026-12-04T11:18:00Z",
+  "engine": "retrieval_provenance",
+  "engine_module": "cain_a75_engines/retrievalprov/engine.py",
+  "name": "Research Retrieval Provenance",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-032",
+  "status": "DELIVERABLE"
+}
